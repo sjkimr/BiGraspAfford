@@ -21,9 +21,12 @@ bigraspafford/
 
 ```bibtex
 @inproceedings{kim2026bigraspafford,
-  title     = {BiGraspAfford: Collision-Aware Bimanual Grasp Affordance Learning for Dual-Arm Manipulation},
-  author    = {Kim, SungJun and Seo, MinJi and Lee, Yisoo and Kim, Sangpil and Kim, KangGeon},
-  booktitle = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-  year      = {2026}
+  title={BiGraspAfford: Collision-Aware Bimanual Grasp Affordance Learning for Dual-Arm Manipulation},
+  author={Kim, Sungjun and Seo, Minji and Lee, Yisoo and Kim, Sangpil and Kim, KangGeon},
+  booktitle={2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages={4935--4942},
+  year={2026},
+  organization={IEEE},
+  doi={10.1109/IROS61738.2026.11776165}
 }
 ```
